@@ -1,0 +1,78 @@
+
+/* Main page */
+.password-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Heading */
+.password-page h1 {
+  color: #29245c;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.password-page > p {
+  color: #444;
+  font-size: 17px;
+}
+
+/* Password card */
+.password-box {
+  background: white;
+  width: 350px;
+  max-width: 100%;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+
+/* Password input */
+.password-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 15px;
+  border: 1px solid #aaa;
+  border-radius: 7px;
+  font-size: 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Buttons */
+.password-box button {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  background: #6750d8;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.password-box button:hover {
+  background: #4935ad;
+}
+
+/* Requirements */
+.password-box h4 {
+  color: #29245c;
+  margin-top: 20px;
+}
+
+.password-box p {
+  color: #267b45;
+  text-align: left;
+  font-size: 14px;
+}
